@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What was the Revenue from Operations for FY22, FY23, and FY24? Cite the page numbers.",
+    "expected_terms": ["revenue", "operations", "2022", "2023", "2024"]
+  },
+  {
+    "question": "What is the year-over-year revenue growth rate from FY23 to FY24?",
+    "expected_terms": ["growth", "revenue", "%"]
+  },
+  {
+    "question": "What are the primary risk factors regarding debt obligations or credit facilities mentioned in the prospectus?",
+    "expected_terms": ["debt", "risk", "facilities", "borrowings"]
+  },
+  {
+    "question": "What was the EBITDA margin for FY24 and what formula was used to compute it?",
+    "expected_terms": ["ebitda", "margin", "%"]
+  },
+  {
+    "question": "Provide a structured summary of the issuer's key promoters and pre-IPO shareholding.",
+    "expected_terms": ["promoters", "shareholding", "equity"]
+  }
+]

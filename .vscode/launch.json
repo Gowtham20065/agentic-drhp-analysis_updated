@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "🚀 Run Chainlit Web UI",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "chainlit",
+      "args": ["run", "src/app.py", "-w"],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "📊 Index Sample DRHP",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.index_sample",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "🧪 Run Pytest Tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["tests", "-v"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "📈 Run Evaluation Benchmark",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.eval",
+      "args": ["eval_cases.json"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
